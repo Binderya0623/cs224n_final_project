@@ -1,0 +1,71 @@
+{
+  "fold": 5,
+  "fit_rows": 54041,
+  "val_rows": 7056,
+  "test_rows": 4181,
+  "val_groups": [
+    "jedit",
+    "lucene",
+    "neo4j",
+    "velocity"
+  ],
+  "val_projects": [
+    "jedit",
+    "lucene",
+    "neo4j",
+    "velocity"
+  ],
+  "class_weights": [
+    0.6818193197250366,
+    1.8749912977218628
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_loss_per_row": 0.5950310818001695,
+      "val_auc": 0.6886028457355042,
+      "seconds": 105.0
+    },
+    {
+      "epoch": 1,
+      "train_loss_per_row": 0.5120449262639273,
+      "val_auc": 0.7024126316481277,
+      "seconds": 104.9
+    }
+  ],
+  "args": {
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "epochs": 2,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 512,
+    "token_budget": 8192,
+    "infer_budget": 32768
+  },
+  "threshold": 0.5330697029829026,
+  "test": {
+    "auc": 0.7230387274107466,
+    "f1": 0.28225806451612906,
+    "mcc": 0.19317462325697832
+  },
+  "test_at_0.5": {
+    "auc": 0.7230387274107466,
+    "f1": 0.28862164662349676,
+    "mcc": 0.19833601992421673
+  },
+  "fit_auc_in_sample": 0.8678788420955739,
+  "val_auc": 0.7024155891099683,
+  "pca_explained_variance": 0.8171098828315735,
+  "seconds": 228.8
+}

@@ -1,0 +1,73 @@
+{
+  "fold": 0,
+  "fit_rows": 34053,
+  "val_rows": 3881,
+  "test_rows": 27344,
+  "val_groups": [
+    "android-universal-image-loader",
+    "mapdb-mapdb",
+    "mct",
+    "netty",
+    "orientdb"
+  ],
+  "val_projects": [
+    "android-universal-image-loader",
+    "mapdb-mapdb",
+    "mct",
+    "netty",
+    "orientdb"
+  ],
+  "class_weights": [
+    0.6376966238021851,
+    2.3155853748321533
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_loss_per_row": 0.5701509455611806,
+      "val_auc": 0.7692764266546872,
+      "seconds": 114.7
+    },
+    {
+      "epoch": 1,
+      "train_loss_per_row": 0.4671648584435682,
+      "val_auc": 0.744907653060671,
+      "seconds": 113.9
+    }
+  ],
+  "args": {
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "epochs": 2,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 512,
+    "token_budget": 8192,
+    "infer_budget": 32768
+  },
+  "threshold": 0.2845759987831116,
+  "test": {
+    "auc": 0.6197429475607908,
+    "f1": 0.4546762589928058,
+    "mcc": 0.16843610299831083
+  },
+  "test_at_0.5": {
+    "auc": 0.6197429475607908,
+    "f1": 0.3614561642852014,
+    "mcc": 0.1512770810591062
+  },
+  "fit_auc_in_sample": 0.8981816767188707,
+  "val_auc": 0.7449084668812983,
+  "pca_explained_variance": 0.8046892881393433,
+  "seconds": 256.4
+}

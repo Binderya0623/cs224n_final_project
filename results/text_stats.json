@@ -1,0 +1,383 @@
+{
+  "rows": 65278,
+  "empty_texts": 1,
+  "vocabulary_size": 21255,
+  "total_words": 3350155,
+  "hapax_words": 4263,
+  "words_per_class": {
+    "5": 6.0,
+    "25": 14.0,
+    "50": 27.0,
+    "75": 54.0,
+    "95": 164.0,
+    "99": 398.0,
+    "mean": 51.321348693281045,
+    "max": 10572
+  },
+  "words_median_by_label": {
+    "clean": 23.0,
+    "defective": 46.0
+  },
+  "tokens_per_class": {
+    "5": 9.0,
+    "25": 17.0,
+    "50": 31.0,
+    "75": 60.0,
+    "95": 180.0,
+    "99": 442.0,
+    "mean": 58.6224761788045,
+    "max": 12621
+  },
+  "tokens_per_word": 1.1422629699222873,
+  "share_over_128_tokens": 0.0850822635497411,
+  "share_over_256_tokens": 0.026073102729863046,
+  "share_truncated_at_512": 0.007429761941235945,
+  "rows_truncated_at_512": 485,
+  "share_of_tokens_dropped_by_truncation": 0.06986462169805355,
+  "top_words": [
+    [
+      "get",
+      142058
+    ],
+    [
+      "set",
+      64886
+    ],
+    [
+      "name",
+      58972
+    ],
+    [
+      "f",
+      40660
+    ],
+    [
+      "type",
+      39797
+    ],
+    [
+      "id",
+      30088
+    ],
+    [
+      "is",
+      28773
+    ],
+    [
+      "value",
+      27275
+    ],
+    [
+      "to",
+      25259
+    ],
+    [
+      "create",
+      25091
+    ],
+    [
+      "node",
+      23310
+    ],
+    [
+      "index",
+      21470
+    ],
+    [
+      "key",
+      19703
+    ],
+    [
+      "element",
+      19222
+    ],
+    [
+      "file",
+      19032
+    ],
+    [
+      "string",
+      18693
+    ],
+    [
+      "action",
+      18417
+    ],
+    [
+      "add",
+      18286
+    ],
+    [
+      "test",
+      17063
+    ],
+    [
+      "data",
+      16851
+    ],
+    [
+      "parent",
+      16497
+    ],
+    [
+      "text",
+      15612
+    ],
+    [
+      "listener",
+      14691
+    ],
+    [
+      "context",
+      14448
+    ],
+    [
+      "size",
+      14302
+    ],
+    [
+      "i",
+      14064
+    ],
+    [
+      "source",
+      13967
+    ],
+    [
+      "er",
+      13622
+    ],
+    [
+      "field",
+      13584
+    ],
+    [
+      "selection",
+      13080
+    ],
+    [
+      "page",
+      12816
+    ],
+    [
+      "property",
+      12721
+    ],
+    [
+      "start",
+      12642
+    ],
+    [
+      "in",
+      12464
+    ],
+    [
+      "event",
+      11797
+    ],
+    [
+      "path",
+      11299
+    ],
+    [
+      "message",
+      11033
+    ],
+    [
+      "line",
+      10252
+    ],
+    [
+      "remove",
+      10041
+    ],
+    [
+      "handle",
+      9843
+    ]
+  ],
+  "per_project": {
+    "android-universal-image-loader": {
+      "rows": 63,
+      "median_words": 25.0,
+      "vocab": 311
+    },
+    "ant": {
+      "rows": 1461,
+      "median_words": 26.0,
+      "vocab": 2196
+    },
+    "antlr4": {
+      "rows": 427,
+      "median_words": 20.0,
+      "vocab": 1338
+    },
+    "apache": {
+      "rows": 192,
+      "median_words": 30.5,
+      "vocab": 1132
+    },
+    "argouml": {
+      "rows": 1566,
+      "median_words": 19.0,
+      "vocab": 2289
+    },
+    "broadleafcommerce-broadleaf": {
+      "rows": 1304,
+      "median_words": 30.5,
+      "vocab": 2019
+    },
+    "camel": {
+      "rows": 2671,
+      "median_words": 20.0,
+      "vocab": 1297
+    },
+    "ceylon-ide-eclipse": {
+      "rows": 935,
+      "median_words": 25.0,
+      "vocab": 1912
+    },
+    "ckjm": {
+      "rows": 9,
+      "median_words": 20.0,
+      "vocab": 96
+    },
+    "eclipse": {
+      "rows": 24009,
+      "median_words": 30.0,
+      "vocab": 9599
+    },
+    "eclipse_jdt_core": {
+      "rows": 1524,
+      "median_words": 42.5,
+      "vocab": 3049
+    },
+    "elasticsearch": {
+      "rows": 4573,
+      "median_words": 21.0,
+      "vocab": 3191
+    },
+    "equinox": {
+      "rows": 320,
+      "median_words": 31.0,
+      "vocab": 1424
+    },
+    "forrest": {
+      "rows": 67,
+      "median_words": 20.0,
+      "vocab": 173
+    },
+    "hazelcast": {
+      "rows": 2372,
+      "median_words": 25.0,
+      "vocab": 2070
+    },
+    "ivy": {
+      "rows": 596,
+      "median_words": 27.0,
+      "vocab": 979
+    },
+    "jedit": {
+      "rows": 1695,
+      "median_words": 28.0,
+      "vocab": 2503
+    },
+    "junit": {
+      "rows": 595,
+      "median_words": 8.0,
+      "vocab": 904
+    },
+    "log4j": {
+      "rows": 401,
+      "median_words": 19.0,
+      "vocab": 848
+    },
+    "lucene": {
+      "rows": 1090,
+      "median_words": 30.0,
+      "vocab": 1848
+    },
+    "mapdb-mapdb": {
+      "rows": 241,
+      "median_words": 20.0,
+      "vocab": 901
+    },
+    "mcmmo": {
+      "rows": 250,
+      "median_words": 27.0,
+      "vocab": 999
+    },
+    "mct": {
+      "rows": 1213,
+      "median_words": 21.0,
+      "vocab": 2252
+    },
+    "mylyn": {
+      "rows": 1406,
+      "median_words": 27.0,
+      "vocab": 2286
+    },
+    "neo4j": {
+      "rows": 3642,
+      "median_words": 22.0,
+      "vocab": 3964
+    },
+    "netty": {
+      "rows": 866,
+      "median_words": 20.0,
+      "vocab": 1577
+    },
+    "orientdb": {
+      "rows": 1498,
+      "median_words": 27.0,
+      "vocab": 2223
+    },
+    "oryx": {
+      "rows": 462,
+      "median_words": 17.0,
+      "vocab": 952
+    },
+    "pbeans": {
+      "rows": 77,
+      "median_words": 23.0,
+      "vocab": 290
+    },
+    "pde_ui": {
+      "rows": 1491,
+      "median_words": 35.0,
+      "vocab": 2182
+    },
+    "poi": {
+      "rows": 1362,
+      "median_words": 43.0,
+      "vocab": 2059
+    },
+    "synapse": {
+      "rows": 635,
+      "median_words": 18.0,
+      "vocab": 731
+    },
+    "titan": {
+      "rows": 933,
+      "median_words": 21.0,
+      "vocab": 1872
+    },
+    "velocity": {
+      "rows": 629,
+      "median_words": 20.0,
+      "vocab": 1029
+    },
+    "xalan": {
+      "rows": 3269,
+      "median_words": 31.0,
+      "vocab": 2227
+    },
+    "xerces": {
+      "rows": 1434,
+      "median_words": 29.0,
+      "vocab": 1697
+    }
+  },
+  "encoding_seconds": 18.48861074447632,
+  "device": "NVIDIA GeForce RTX 4070"
+}

@@ -1,0 +1,67 @@
+{
+  "fold": 9,
+  "fit_rows": 52916,
+  "val_rows": 8215,
+  "test_rows": 4147,
+  "val_groups": [
+    "elasticsearch",
+    "neo4j"
+  ],
+  "val_projects": [
+    "elasticsearch",
+    "neo4j"
+  ],
+  "class_weights": [
+    0.6844651699066162,
+    1.8552696704864502
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_loss_per_row": 0.5917058154010497,
+      "val_auc": 0.7270865012341132,
+      "seconds": 103.4
+    },
+    {
+      "epoch": 1,
+      "train_loss_per_row": 0.5057793938271521,
+      "val_auc": 0.7215275193743554,
+      "seconds": 103.4
+    }
+  ],
+  "args": {
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "epochs": 2,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 512,
+    "token_budget": 8192,
+    "infer_budget": 32768
+  },
+  "threshold": 0.6689494729042057,
+  "test": {
+    "auc": 0.5627555438486739,
+    "f1": 0.2889026658400496,
+    "mcc": 0.12700719365458296
+  },
+  "test_at_0.5": {
+    "auc": 0.5627555438486739,
+    "f1": 0.34479830148619955,
+    "mcc": 0.10200836615042355
+  },
+  "fit_auc_in_sample": 0.8721579316566385,
+  "val_auc": 0.7215304163539001,
+  "pca_explained_variance": 0.8262878060340881,
+  "seconds": 225.6
+}

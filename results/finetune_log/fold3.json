@@ -1,0 +1,73 @@
+{
+  "fold": 3,
+  "fit_rows": 54565,
+  "val_rows": 6560,
+  "test_rows": 4153,
+  "val_groups": [
+    "hazelcast",
+    "netty",
+    "orientdb",
+    "oryx",
+    "poi"
+  ],
+  "val_projects": [
+    "hazelcast",
+    "netty",
+    "orientdb",
+    "oryx",
+    "poi"
+  ],
+  "class_weights": [
+    0.640163779258728,
+    2.28362774848938
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_loss_per_row": 0.5929438834982389,
+      "val_auc": 0.6663369466279266,
+      "seconds": 126.4
+    },
+    {
+      "epoch": 1,
+      "train_loss_per_row": 0.5065148961746573,
+      "val_auc": 0.6496427896864627,
+      "seconds": 135.2
+    }
+  ],
+  "args": {
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "epochs": 2,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 512,
+    "token_budget": 8192,
+    "infer_budget": 32768
+  },
+  "threshold": 0.029986508190631866,
+  "test": {
+    "auc": 0.5829407999820342,
+    "f1": 0.7081218274111675,
+    "mcc": 0.0799636940930106
+  },
+  "test_at_0.5": {
+    "auc": 0.5829407999820342,
+    "f1": 0.5227613806903452,
+    "mcc": 0.09846673481814662
+  },
+  "fit_auc_in_sample": 0.8728552338033504,
+  "val_auc": 0.6496264638037599,
+  "pca_explained_variance": 0.8678537011146545,
+  "seconds": 282.2
+}

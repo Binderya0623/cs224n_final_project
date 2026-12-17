@@ -1,0 +1,4 @@
+project_a,project_b,shared_names,share_of_smaller,merged
+eclipse,eclipse_jdt_core,1121,0.7356,True
+eclipse,equinox,78,0.2445,True
+eclipse,pde_ui,426,0.2857,True
