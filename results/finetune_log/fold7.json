@@ -1,0 +1,75 @@
+{
+  "fold": 7,
+  "fit_rows": 54780,
+  "val_rows": 6303,
+  "test_rows": 4195,
+  "val_groups": [
+    "android-universal-image-loader",
+    "ckjm",
+    "junit",
+    "titan",
+    "xalan",
+    "xerces"
+  ],
+  "val_projects": [
+    "android-universal-image-loader",
+    "ckjm",
+    "junit",
+    "titan",
+    "xalan",
+    "xerces"
+  ],
+  "class_weights": [
+    0.6403422355651855,
+    2.2813594341278076
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_loss_per_row": 0.5883404133134252,
+      "val_auc": 0.6493406802454179,
+      "seconds": 104.5
+    },
+    {
+      "epoch": 1,
+      "train_loss_per_row": 0.49923928266645823,
+      "val_auc": 0.6384396325609776,
+      "seconds": 104.4
+    }
+  ],
+  "args": {
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "epochs": 2,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 512,
+    "token_budget": 8192,
+    "infer_budget": 32768
+  },
+  "threshold": 0.34842339158058167,
+  "test": {
+    "auc": 0.626176250126686,
+    "f1": 0.3704945515507125,
+    "mcc": 0.13223100291639853
+  },
+  "test_at_0.5": {
+    "auc": 0.626176250126686,
+    "f1": 0.25872249060654856,
+    "mcc": 0.1313896541315928
+  },
+  "fit_auc_in_sample": 0.8782242406173356,
+  "val_auc": 0.6384302907469757,
+  "pca_explained_variance": 0.8282966613769531,
+  "seconds": 227.8
+}

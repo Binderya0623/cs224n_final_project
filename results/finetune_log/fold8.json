@@ -1,0 +1,75 @@
+{
+  "fold": 8,
+  "fit_rows": 54876,
+  "val_rows": 6247,
+  "test_rows": 4155,
+  "val_groups": [
+    "camel",
+    "ceylon-ide-eclipse",
+    "forrest",
+    "jedit",
+    "mcmmo",
+    "velocity"
+  ],
+  "val_projects": [
+    "camel",
+    "ceylon-ide-eclipse",
+    "forrest",
+    "jedit",
+    "mcmmo",
+    "velocity"
+  ],
+  "class_weights": [
+    0.669627845287323,
+    1.973814845085144
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_loss_per_row": 0.5829094679022714,
+      "val_auc": 0.5906019002605001,
+      "seconds": 105.9
+    },
+    {
+      "epoch": 1,
+      "train_loss_per_row": 0.4980234234594531,
+      "val_auc": 0.5908067947609865,
+      "seconds": 105.8
+    }
+  ],
+  "args": {
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "epochs": 2,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 512,
+    "token_budget": 8192,
+    "infer_budget": 32768
+  },
+  "threshold": 0.5995783436298371,
+  "test": {
+    "auc": 0.6580125523830374,
+    "f1": 0.23814328960645811,
+    "mcc": 0.13979244887073194
+  },
+  "test_at_0.5": {
+    "auc": 0.6580125523830374,
+    "f1": 0.2621902478017586,
+    "mcc": 0.13330338205303327
+  },
+  "fit_auc_in_sample": 0.8734850614291184,
+  "val_auc": 0.5908072480674037,
+  "pca_explained_variance": 0.8153780102729797,
+  "seconds": 230.6
+}
